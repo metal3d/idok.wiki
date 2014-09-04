@@ -34,6 +34,8 @@ On raspberry:
 
 Seems to be ok.
 
+## Then... GO program
+
 Now, tried this code:
 
 ```go
