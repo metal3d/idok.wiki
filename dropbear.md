@@ -96,3 +96,12 @@ On computer, nothing appears
 Change PORT const to 22 and rerun main.go. Now, message is sent.
 
 So I really guess that the problem comes from crypto package for the Accept() function. 
+
+See more...
+===========
+
+I opened discussion on go-nuts
+https://groups.google.com/forum/#!topic/golang-nuts/k6V8AbBgc1k
+
+And an issue:
+https://code.google.com/p/go/issues/detail?id=8657
