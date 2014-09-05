@@ -4,7 +4,7 @@ I'm using Raspbmc that uses Dropbear ssh server instead of openssh.
 
 I finnaly found where was the problem and I finally patcher go.crypto/ssh package. 
 
-The solution is explained in the issue And an issue:
+The solution is explained in the issue 
 https://code.google.com/p/go/issues/detail?id=8657 with a patch.
 
 
